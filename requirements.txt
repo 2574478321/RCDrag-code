@@ -1,0 +1,21 @@
+# Tested compatibility baseline: Python 3.12, CUDA 12.4, PyTorch 2.5.
+# Install only one OpenCV wheel. This project uses opencv-python because the
+# validated environment already contains that package.
+
+torch==2.5.1
+torchvision==0.20.1
+
+diffusers>=0.37.0
+transformers>=4.55.4,<4.56
+accelerate>=1.10.1,<1.11
+huggingface-hub>=0.34.4,<1.0
+tokenizers>=0.21.4,<0.22
+
+gradio>=6.13,<6.14
+numpy>=2.1,<2.2
+Pillow>=11.3,<12
+opencv-python>=4.11,<4.12
+safetensors>=0.6.2,<0.7
+sentencepiece>=0.2,<0.3
+protobuf>=6.31,<7
+einops>=0.8.1,<0.9
